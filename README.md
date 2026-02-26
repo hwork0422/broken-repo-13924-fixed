@@ -102,7 +102,7 @@ The final `notes.txt` now contains both sets of notes:
 ## Task 5: Remove Leaked Secrets
 
 ### Problem
-`secrets.txt` contained a hardcoded API key: `sk_live_1234567890abcdefghijklmnopqrstuvwxyz`
+`secrets.txt` contained a hardcoded API key: `sk_live_[REDACTED]`
 
 ### Solution
 Removed the API key from the current working tree and set it to empty. Created `SECURITY_RESPONSE.md` documenting the production response process.

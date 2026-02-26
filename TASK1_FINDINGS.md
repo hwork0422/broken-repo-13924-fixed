@@ -23,7 +23,7 @@ This line should not be here - it was added by mistake.
 **File:** `secrets.txt`
 **Problem:** Contains a hardcoded API key:
 ```
-API_KEY=sk_live_1234567890abcdefghijklmnopqrstuvwxyz
+API_KEY=sk_live_[REDACTED]
 ```
 **Impact:** Security risk - API keys should never be committed to version control.
 
